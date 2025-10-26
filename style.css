@@ -1,0 +1,60 @@
+
+body {
+    display: flex;
+    justify-content: center;   
+    align-items: flex-start;   
+    gap: 30px;                 
+    margin: 20px;
+    padding: 0;
+    background-color: #f8f8f8;
+}
+
+
+#Cards {
+    display: inline-block;     
+    padding: 10px;
+    border: 2px solid red;
+    border-radius: 8px;
+    background: #fff;
+}
+
+
+#card1, #card2, #card3 {
+    width: 260px;            
+    background: #fafafa;
+    border: 2px solid #000;
+    border-radius: 8px;
+    padding: 8px;
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.12);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+
+#card1 div, #card2 div, #card3 div {
+    border: 1px solid #000;
+    border-radius: 4px;
+    margin: 8px 0;
+    overflow: hidden;
+}
+
+
+#card1 p, #card2 p, #card3 p {
+    border: 1px solid #000;
+    margin: 4px 0;
+    padding: 6px;
+    font-size: 0.95em;
+}
+
+
+img {
+    width: 15%;
+    height: auto;
+    display: block;
+    margin: 6px auto;
+}
+
+
+#Cards > * {
+    margin: 0;
+}
